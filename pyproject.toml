@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "snapcode-ai"
+version = "1.0.0"
+description = "🎨 SnapCode-AI - AI-Powered Code Screenshot Beautification & Social Sharing Engine"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "SnapCode-AI Team"},
+]
+keywords = [
+    "code-screenshot",
+    "code-beautify",
+    "syntax-highlighting",
+    "social-media",
+    "carbon-alternative",
+    "ray-so-alternative",
+    "code-image",
+    "developer-tools",
+    "cli",
+    "web-ui",
+    "zero-dependencies",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Environment :: Web Environment",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Utilities",
+    "Typing :: Typed",
+]
+
+[project.scripts]
+snapcode = "snapcode_ai.cli:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]
+export = [
+    "Pillow>=9.0",
+    "playwright>=1.40",
+]
+
+[project.urls]
+Homepage = "https://github.com/gitstq/SnapCode-AI"
+Repository = "https://github.com/gitstq/SnapCode-AI"
+Issues = "https://github.com/gitstq/SnapCode-AI/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
